@@ -1,0 +1,126 @@
+{
+  "version": "1.1",
+  "date": "2026-01-25",
+  "species": [
+    {
+      "name": "Western Cattle Egret",
+      "slots": {
+        "WHITE_PRIMARY": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Western_cattle_egret.jpg",
+          "caption": "Western Cattle Egret",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "WHITE_ALT": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Western_cattle_egret_in_flight.jpg",
+          "caption": "Western Cattle Egret in flight",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "NONWHITE_REF": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Western_cattle_egret_breeding.jpg",
+          "caption": "Western Cattle Egret breeding",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        }
+      }
+    },
+    {
+      "name": "Snowy Egret",
+      "slots": {
+        "WHITE_PRIMARY": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Snowy_egret.jpg",
+          "caption": "Snowy Egret",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "WHITE_ALT": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Snowy_egret_in_flight.jpg",
+          "caption": "Snowy Egret in flight",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "NONWHITE_REF": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Snowy_egret_breeding.jpg",
+          "caption": "Snowy Great Egret breeding",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        }
+      }
+    },
+    {
+      "name": "Great Egret",
+      "slots": {
+        "WHITE_PRIMARY": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Great_egret.jpg",
+          "caption": "Great Egret",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "WHITE_ALT": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Great_egret_in_flight.jpg",
+          "caption": "Great Egret in flight",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "NONWHITE_REF": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Great_egret_wading.jpg",
+          "caption": "Typical Great Egret wading",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        }
+      }
+    },
+    {
+      "name": "Great Blue Heron — White Morph",
+      "slots": {
+        "WHITE_PRIMARY": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Great_white_heron.jpg",
+          "caption": "White morph Great Blue Heron (\"Great White Heron\")",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "WHITE_ALT": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Great_white_heron_in_flight.jpg",
+          "caption": "White morph in flight",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "NONWHITE_REF": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Great_blue_heron.jpg",
+          "caption": "Typical Great Blue Heron (blue form)",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        }
+      }
+    },
+    {
+      "name": "Little Blue Heron — Juvenile (White Phase)",
+      "slots": {
+        "WHITE_PRIMARY": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Little_blue_heron_juvenile.jpg",
+          "caption": "Little Blue Heron — Juvenile (White Phase)",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "WHITE_ALT": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Little_blue_heron_juvenile_in_flight.jpg",
+          "caption": "White juvenile in flight",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "NONWHITE_REF": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Little_blue_heron.jpg",
+          "caption": "Typical Little Blue Heron (adult)",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        }
+      }
+    },
+    {
+      "name": "Reddish Egret — White Morph",
+      "slots": {
+        "WHITE_PRIMARY": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Reddish_egret_white_morph.jpg",
+          "caption": "Reddish Egret — White Morph",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "WHITE_ALT": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Reddish_egret_white_morph_in_flight.jpg",
+          "caption": "White juvenile in flight",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        },
+        "NONWHITE_REF": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/…/Reddish_egret.jpg",
+          "caption": "Typical Reddish Egret",
+          "credit": "Photo: <photographer>, CC BY-SA <version>, via Wikimedia Commons"
+        }
+      }
+    }
+  ]
+}
