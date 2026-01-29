@@ -6,16 +6,19 @@
       "name": "Western Cattle Egret",
       "slots": {
         "WHITE_PRIMARY": {
+          "file": "images/Western Cattle Egret.WHITE_PRIMARY.jpg",
           "url": "https://www.allaboutbirds.org/guide/Western_Cattle-Egret/photo-gallery/70691271",
           "caption": "Western Cattle Egret (non-breeding plumage)",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "WHITE_ALT": {
+          "file": "images/Western Cattle Egret.WHITE_ALT.jpeg",
           "url": "https://nhpbs.org/natureworks/cattleegret.htm",
           "caption": "Cattle Egret foraging",
           "credit": "All photos from allaboutbirds.org or wikimedia (except this one is from NHPBS.org)"
         },
         "NONWHITE_REF": {
+          "file": "images/Western Cattle Egret.NONWHITE_REF.jpeg",
           "url": "https://www.allaboutbirds.org/guide/Western_Cattle-Egret",
           "caption": "Western Cattle Egret in breeding plumage (buff/orange)",
           "credit": "All photos from allaboutbirds.org or wikimedia."
@@ -26,16 +29,19 @@
       "name": "Snowy Egret",
       "slots": {
         "WHITE_PRIMARY": {
+          "file": "images/Snowy Egret.WHITE_PRIMARY.jpg",
           "url": "https://www.allaboutbirds.org/guide/Snowy_Egret/photo-gallery/70611091",
           "caption": "Snowy Egret, note feet, legs, and bill.",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "WHITE_ALT": {
+          "file": "images/Snowy Egret.WHITE_ALT.jpg",
           "url": "https://www.allaboutbirds.org/guide/Snowy_Egret/photo-gallery/70611091",
           "caption": "Snowy Egret Immature",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "NONWHITE_REF": {
+          "file": "images/Snowy Egret.NONWHITE_REF.jpg",
           "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Snowy_Egret_in_Breeding_Plumage.jpg",
           "caption": "Snowy Egret in breeding plumage with ornamental plumes",
           "credit": "All photos from allaboutbirds.org or wikimedia."
@@ -46,16 +52,19 @@
       "name": "Great Egret",
       "slots": {
         "WHITE_PRIMARY": {
+          "file": "images/Great Egret.WHITE_PRIMARY.jpg",
           "url": "https://www.allaboutbirds.org/guide/Great_Egret/photo-gallery/70610211",
           "caption": "Great Egret aka (\"Great White Heron\"), ambiguously.",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "WHITE_ALT": {
+          "file": "images/Great Egret.WHITE_ALT.jpg",
           "url": "https://www.allaboutbirds.org/guide/Great_Egret/photo-gallery/70610211",
           "caption": "Great Egret in flight, see black feet, yellow bill.",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "NONWHITE_REF": {
+          "file": "images/Great Egret.NONWHITE_REF.jpg",
           "url": "https://commons.wikimedia.org/wiki/File:Great_Egret_Breeding_Kabini_Nagarhole_Apr22_D72_23613.jpg",
           "caption": "Great Egret in breeding plumage and bright green beak.",
           "credit": "All photos from allaboutbirds.org or wikimedia."
@@ -66,16 +75,19 @@
       "name": "Great Blue Heron — White Morph",
       "slots": {
         "WHITE_PRIMARY": {
+          "file": "images/Great Blue Heron — White Morph.WHITE_PRIMARY.jpg",
           "url": "https://search.macaulaylibrary.org/catalog?taxonCode=grwher&mediaType=photo&sort=rating_rank_desc",
           "caption": "White morph Great Blue Heron (\"Great White Heron\"). Heavier bill than egret.",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "WHITE_ALT": {
+          "file": "images/Great Blue Heron — White Morph.WHITE_ALT.jpeg",
           "url": "https://commons.wikimedia.org/wiki/File:Great_blue_heron_(Ardea_herodias_occidentalis)_white_form.JPG",
           "caption": "Great White Heron in Florida. Pink thighs, darker from knees down, like GBH.",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "NONWHITE_REF": {
+          "file": "images/Great Blue Heron — White Morph.NONWHITE_REF.jpg",
           "url": "https://www.allaboutbirds.org/guide/Great_Blue_Heron/photo-gallery/304479371",
           "caption": "Typical Great Blue Heron (blue form)",
           "credit": "All photos from allaboutbirds.org or wikimedia."
@@ -83,19 +95,22 @@
       }
     },
     {
-      "name": "Little Blue Heron — Juvenile",
+      "name": "Little Blue Heron — Juvenile (White Phase)",
       "slots": {
         "WHITE_PRIMARY": {
+          "file": "images/Little Blue Heron — Juvenile.WHITE_PRIMARY.jpg",
           "url": "https://www.allaboutbirds.org/guide/Little_Blue_Heron/photo-gallery/304483521",
           "caption": "Little Blue Heron — Juvenile",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "WHITE_ALT": {
+          "file": "images/Little Blue Heron — Juvenile.WHITE_ALT.jpg",
           "url": "https://www.allaboutbirds.org/guide/Little_Blue_Heron/photo-gallery/304483461",
           "caption": "Juvenile Little Blue Heron, in flight see dusky tips.",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "NONWHITE_REF": {
+          "file": "images/Little Blue Heron — Juvenile.NONWHITE_REF.jpg",
           "url": "https://www.allaboutbirds.org/guide/Little_Blue_Heron/photo-gallery/70689401",
           "caption": "Adult Little Blue Heron (slate blue plumage)",
           "credit": "All photos from allaboutbirds.org or wikimedia."
@@ -106,16 +121,19 @@
       "name": "Reddish Egret — White Morph",
       "slots": {
         "WHITE_PRIMARY": {
+          "file": "images/Reddish Egret — White Morph.WHITE_PRIMARY.jpg",
           "url": "https://www.allaboutbirds.org/guide/Reddish_Egret/photo-gallery/304962351",
           "caption": "Reddish Egret — White Morph, Breeding. Mostly Gulf coast.",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "WHITE_ALT": {
+          "file": "images/Reddish Egret — White Morph.WHITE_ALT.jpg",
           "url": "https://www.allaboutbirds.org/guide/Reddish_Egret/photo-gallery/70690191",
           "caption": "White morph Reddish Egret, Juvenile white morph",
           "credit": "All photos from allaboutbirds.org or wikimedia."
         },
         "NONWHITE_REF": {
+          "file": "images/Reddish Egret — White Morph.NONWHITE_REF.jpg",
           "url": "https://www.allaboutbirds.org/guide/Reddish_Egret/photo-gallery/606669191",
           "caption": "Typical Reddish Egret (dark morph)",
           "credit": "All photos from allaboutbirds.org or wikimedia."
